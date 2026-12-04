@@ -3,14 +3,16 @@
 
 ## 🇬🇧 Free VPN Subscriptions
 > Automatically fetched, deeply deduplicated, and categorized based on GeoIP.
-> **Last Update:** `2026-12-04 07:05:30 UTC`
-> **Total Active Configs:** `97`
+> **Last Update:** `2026-12-04 16:43:03 UTC`
+> **Total Active Configs:** `176`
 
 ### 📊 Statistics
-- **Vless**: 27
-- **Ss**: 47
-- **Vmess**: 18
+- **Ss**: 79
+- **Vmess**: 26
+- **Vless**: 52
+- **Hysteria2**: 13
 - **Trojan**: 5
+- **Wireguard**: 1
 
 ### 🔗 Main Links (Import these to your client)
 * **Mix All (Base64):** `https://raw.githubusercontent.com/vpnineh/x1/main/sub/base64/all`
