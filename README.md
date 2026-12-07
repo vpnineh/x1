@@ -3,14 +3,14 @@
 
 ## 🇬🇧 Free VPN Subscriptions
 > Automatically fetched, deeply deduplicated, and categorized based on GeoIP.
-> **Last Update:** `2026-12-06 21:14:04 UTC`
+> **Last Update:** `2026-12-07 03:07:03 UTC`
 > **Total Active Configs:** `187`
 
 ### 📊 Statistics
-- **Vless**: 44
 - **Ss**: 98
 - **Vmess**: 28
 - **Hysteria2**: 12
+- **Vless**: 44
 - **Trojan**: 5
 
 ### 🔗 Main Links (Import these to your client)
