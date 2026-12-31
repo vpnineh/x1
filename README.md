@@ -3,7 +3,7 @@
 
 ## 🇬🇧 Free VPN Subscriptions
 > Automatically fetched, deeply deduplicated, and categorized based on GeoIP.
-> **Last Update:** `2026-12-31 07:47:02 UTC`
+> **Last Update:** `2026-12-31 16:06:08 UTC`
 > **Total Active Configs:** `201`
 
 ### 📊 Statistics
